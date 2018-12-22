@@ -1,3 +1,15 @@
+Rundown:
+
+2 Channels: Control and Data
+
+Connect with typical tcp: opening socket, listening.
+
+Client sends: 'g','p','l', or 'q'
+
+if they say get, read file name until ;
+
+Class questions: 
+
 What kinds of messages will be exchanged across the control channel?
 
 How should the otherside respond to the messages?
@@ -10,4 +22,4 @@ How will the receiving side know when to start/stop receiving the file?
 
 How to avoid overflowing TCP buffers?
 
-You may want to use diagrams to model your protocol
+You may want to use diagrams to model your protocol.
