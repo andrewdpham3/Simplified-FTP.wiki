@@ -1,4 +1,4 @@
-Rundown:
+**Rundown**:
 
 2 Channels: Control and Data
 
@@ -8,7 +8,7 @@ Client sends: 'g','p','l', or 'q'
 
 if they say get, read file name until ;
 
-Class questions: 
+**Class Questions**: 
 
 What kinds of messages will be exchanged across the control channel?
 
