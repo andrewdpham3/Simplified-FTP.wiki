@@ -1,14 +1,18 @@
-**Rundown**:
+### Overview
 
-2 Channels: Control and Data
+- 2 Channels: Control and Data
+- Connect with typical TCP: opening socket, listening.
+- Client sends one of `g`,`p`,`l`, or `q`
+- Make control decision on first byte
+- `g` and `p` open a separate data channel## 
 
-Connect with typical tcp: opening socket, listening.
+#### Get
+Syntax: `g <filename>;`
 
-Client sends: 'g','p','l', or 'q'
+#### Put
+TODO: how to specify port for control channel
 
-if they say get, read file name until ;
-
-**Class Questions**: 
+### Class Questions
 
 What kinds of messages will be exchanged across the control channel?
 
