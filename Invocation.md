@@ -1,7 +1,3 @@
-`Server:`
+Server: `python serv.py <PORT NUMBER>`
 
-`python serv.py <PORT NUMBER>`
-
-`Client:`
-
-`cli <server machine> <server port>`
+Client: `cli <server machine> <server port>`
