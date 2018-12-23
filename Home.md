@@ -1,1 +1,1 @@
-Welcome to the Simplified-FTP wiki!
+[![Build Status](https://travis-ci.org/andrewdpham3/Simplified-FTP.svg?branch=master)](https://travis-ci.org/andrewdpham3/Simplified-FTP)
