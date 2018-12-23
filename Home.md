@@ -1,1 +1,1 @@
-[![Build Status](https://travis-ci.org/andrewdpham3/Simplified-FTP.svg?branch=master)](https://travis-ci.org/andrewdpham3/Simplified-FTP)
+Yes, we have a wiki.
