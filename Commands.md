@@ -1,4 +1,8 @@
-- `g;<filename>;<port>`: Instructs the server to open the data channel to the client on `<port>` and send the file
-- `p;<filename>;<port>`: Instructs the server to open the data channel on `<port>` and wait for `<size>` bytes to write to file `<filename>`
-- `l;<filename>;<port>`: Instructs the server to send a list of files in the `<filename>` directory over the data channel on `<port>`
-- `q`: Close the connection to the client
+`get <filename>`
+downloads file to client
+`put <filename>`
+uploads file to server
+`ls`
+lists directory
+`quit`
+quit
