@@ -1,7 +1,4 @@
-`ftp> get <file name> (downloads file <file name> from the server)`
-
-`ftp> put <filename> (uploads file <file name> to the server)`
-
-`ftp> ls(lists files on the server)`
-
-`ftp> quit(disconnects from the server and exits)`
+- `g;<filename>;<port>`: Instructs the server to open the data channel to the client on `<port>` and send the file
+- `p;<filename>;<port>`: Instructs the server to open the data channel on `<port>` and wait for `<size>` bytes to write to file `<filename>`
+- `l;<filename>;<port>`: Instructs the server to send a list of files in the `<filename>` directory over the data channel on `<port>`
+- `q`: Close the connection to the client
